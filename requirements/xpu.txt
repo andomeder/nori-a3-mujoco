@@ -18,7 +18,7 @@ etils==1.14.0
     # via mujoco
 farama-notifications==0.0.6
     # via gymnasium
-filelock==4.2.4
+filelock==4.3.0
     # via torch
 fsspec==2026.9.0
     # via
@@ -154,7 +154,7 @@ tcmlib==1.4.0
     #   tbb
     #   torch
     #   umf
-torch==2.9.1+xpu
+torch==2.13.0
     # via nori-a3-mujoco
 typing-extensions==4.16.0
     # via
